@@ -1,13 +1,10 @@
-# 174g-Shaders
+# 17-Shaders
 
 VDMXで使うISFシェーダーのコレクションです。シェーダーは `shaders/` フォルダに順次追加します。
-
-ファイル名の先頭に付く `17` はinaharu、`4g` は志賀、`174g` は二人による共同制作を示します。
 
 ## シェーダー
 
 - [17-Resize Glitch.fs](shaders/17-Resize%20Glitch.fs) — VIDVOXのResize Glitchをベースに、グリッチの発生頻度、表示時間、変化速度、倍率などを調整できるエフェクト。Frequencyは1秒あたりの発生回数（Hz）、Durationは1周期に対する表示時間の割合（0〜1）です。
-- [4g-Stamp Trail.fs](shaders/4g-Stamp%20Trail.fs) — 軽量な持続型画像履歴（スタンプトレイル）エフェクト。時間経過による消失ではなく、Trail Amount（0〜100%）で履歴の保持・消去を調整します。
 - [17-Strobe.fs](shaders/17-Strobe.fs) — 白→黒→元映像、色反転、白の3モードを切り替えられるストロボ。Frequencyで速度、Intensityで強さを調整します。白→黒→元映像は各状態を周期の3分の1ずつ、ほかのモードは効果と元映像を半分ずつ表示します。
 - [17-Origami.fs](shaders/17-Origami.fs) — Modeで折り鶴（Origami Crane）と紙飛行機（Paper Plane）を切り替えられる折り紙ループ。右上へ飛び去り、左下から戻って開きます。折り鶴は羽ばたき、紙飛行機は左右の角折り→辺を2回ずつ折り込み→中央を折って翼を開く手順で組み上がり、翼を固定して滑空します。戻った後は逆順に開きます。周期、Paper Size、Motion、陰影を調整できます。Plane Widthで紙飛行機の翼幅を調整でき、初期値は幅広で短めの形です。Auto Flyを切るとManual Progressで動きを手動操作できます。映像の外側は透明です。
 
